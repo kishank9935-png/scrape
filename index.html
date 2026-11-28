@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>अपना कबाड़ी वाला | घर से कबाड़ Pickup सेवा — गांव और कस्बों में</title>
+  <meta
+    name="description"
+    content="अपना कबाड़ी वाला — गांव, कस्बों और आसपास के क्षेत्रों में घर आकर हर तरह का पुराना कबाड़ (लोहा, तांबा, पीतल, अखबार, गत्ता, प्लास्टिक, बैटरी, इलेक्ट्रॉनिक सामान) खरीदने की भरोसेमंद सेवा। सही डिजिटल तौल और तुरंत भुगतान।"
+  />
+  <meta property="og:title" content="अपना कबाड़ी वाला — घर बैठे कबाड़ बेचें" />
+  <meta
+    property="og:description"
+    content="हम आपके घर आकर खरीदते हैं हर तरह का पुराना कबाड़। सही तौल, उचित दाम और तुरंत भुगतान।"
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23146B43'/%3E%3Cpath d='M32 14l10 10h-6v12h-8V24h-6l10-10zm-14 28h28v6H18v-6z' fill='%23FFC928'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ========================================================================
+       2. Sticky Responsive Navigation Header
+       ======================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="अपना कबाड़ी वाला होम पेज">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5" />
+            <path d="M11 19h8.2a1.8 1.8 0 0 0 1.55-.88 1.8 1.8 0 0 0 .01-1.78l-3.95-6.84" />
+            <path d="M9.5 5.5l1.53-2.65a1.8 1.8 0 0 1 3.12 0l3.05 5.29" />
+            <path d="M14 16l-3 3 3 3" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-bind="businessName">अपना कबाड़ी वाला</span>
+          <span class="brand-sub" data-bind="tagline">आपके घर से कबाड़ पिकअप सेवा</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="मुख्य नेविगेशन">
+        <a href="#home" class="desktop-nav-link font-en">Home</a>
+        <a href="#categories" class="desktop-nav-link">हम क्या खरीदते हैं?</a>
+        <a href="#services" class="desktop-nav-link">हमारी सेवाएं</a>
+        <a href="#about" class="desktop-nav-link">हमारे बारे में</a>
+        <a href="#contact" class="desktop-nav-link">संपर्क करें</a>
+        <a href="#booking" class="btn btn-yellow desktop-nav-cta">कबाड़ बेचें</a>
+      </nav>
+
+      <!-- Mobile Header Call + Hamburger -->
+      <div class="header-mobile-actions">
+        <a href="tel:+91XXXXXXXXXX" class="mobile-call-btn" data-bind-href="phoneHref" aria-label="अभी कॉल करें">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>कॉल करें</span>
+        </a>
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="mobile-menu-toggle"
+          aria-label="नेविगेशन मेनू खोलें"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="मोबाइल मेनू">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link font-en">Home</a></li>
+        <li><a href="#categories" class="mobile-nav-link">हम क्या खरीदते हैं?</a></li>
+        <li><a href="#services" class="mobile-nav-link">हमारी सेवाएं</a></li>
+        <li><a href="#about" class="mobile-nav-link">हमारे बारे में</a></li>
+        <li><a href="#contact" class="mobile-nav-link">संपर्क करें</a></li>
+      </ul>
+      <a href="#booking" class="btn btn-yellow mobile-nav-cta">कबाड़ बेचें — Pickup बुक करें</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         3. Hero Section
+         ====================================================================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>गांव, कस्बे और आसपास के क्षेत्रों में घर तक Pickup</span>
+          </div>
+
+          <h1 class="hero-title">अब कबाड़ बेचने के लिए कहीं जाने की जरूरत नहीं!</h1>
+          <p class="hero-subtitle">
+            हम आपके घर आकर खरीदते हैं हर तरह का पुराना कबाड़। सही तौल, उचित दाम और तुरंत भुगतान।
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:+91XXXXXXXXXX" class="btn btn-primary" data-bind-href="phoneHref">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span>अभी कॉल करें</span>
+            </a>
+
+            <a
+              href="#booking"
+              id="hero-whatsapp-btn"
+              class="btn btn-whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.91-.12-.45-.14-1.02-.34-1.76-.66-3.09-1.34-5.11-4.46-5.26-4.67-.15-.21-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.55c.28-.31.62-.38.82-.38.21 0 .41 0 .59.01.19.01.44-.07.69.53.26.62.88 2.15.96 2.31.08.16.13.34.03.55-.1.21-.16.34-.31.52-.16.18-.33.4-.47.54-.16.16-.32.33-.14.65.18.31.82 1.35 1.76 2.19 1.21 1.08 2.23 1.42 2.55 1.58.31.16.49.13.68-.08.18-.21.79-.92 1-1.23.21-.31.42-.26.7-.16.29.1 1.82.86 2.13 1.01.31.16.52.23.59.36.08.13.08.75-.16 1.43z" />
+              </svg>
+              <span>WhatsApp पर बुक करें</span>
+            </a>
+          </div>
+
+          <ul class="hero-trust-list" aria-label="हमारी मुख्य विशेषताएं">
+            <li class="hero-trust-item">
+              <span class="hero-trust-icon" aria-hidden="true">✓</span>
+              <span>घर से कबाड़ Pickup</span>
+            </li>
+            <li class="hero-trust-item">
+              <span class="hero-trust-icon" aria-hidden="true">✓</span>
+              <span>सही तौल और उचित भाव</span>
+            </li>
+            <li class="hero-trust-item">
+              <span class="hero-trust-icon" aria-hidden="true">✓</span>
+              <span>तुरंत भुगतान</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-card">
+            <img
+              id="hero-img"
+              src="assets/images/hero-kabadi-pickup.jpg"
+              alt="अपना कबाड़ी वाला के कर्मचारी घर के बाहर ई-रिक्शा और डिजिटल तौल कांटे के साथ कबाड़ खरीदते हुए"
+              width="800"
+              height="500"
+            />
+          </div>
+          <div class="hero-floating-card">
+            <div>
+              <p class="hero-floating-title">डिजिटल कांटे से 100% पारदर्शी तौल</p>
+              <p class="hero-floating-sub">घर, दुकान या खेत-खलिहान से तुरंत कबाड़ उठवाएं</p>
+            </div>
+            <a href="#booking" class="btn btn-yellow btn-sm">बुक करें</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. Scrap Categories (हम क्या खरीदते हैं?)
+         ====================================================================== -->
+    <section class="section section-alt" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">सभी प्रकार का कबाड़</span>
+          <h2 class="section-title">हम क्या खरीदते हैं?</h2>
+          <p class="section-subtitle">
+            घर, दुकान, ऑफिस या गोदाम में रखा किसी भी प्रकार का पुराना कबाड़ बेचने के लिए सीधे WhatsApp पर ताज़ा भाव जानें और Pickup बुक करें।
+          </p>
+        </div>
+
+        <div class="categories-grid" id="categories-grid" aria-live="polite">
+          <!-- Populated dynamically from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. Why Choose Us (हमारी सेवाएं)
+         ====================================================================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">हमारी सेवाएं</span>
+          <h2 class="section-title">अपना कबाड़ी वाला ही क्यों चुनें?</h2>
+          <p class="section-subtitle">
+            स्थानीय विश्वास, साफ-सुथरा काम और घर बैठे आसान सुविधा — यही हमारी पहचान है।
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                <polyline points="9 22 9 12 15 12 15 22" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-title">आपके घर तक Pickup</h3>
+              <p class="feature-desc">भारी लोहा, अखबार या पुराने सामान को कहीं ले जाने की जरूरत नहीं — हमारी टीम आपके दरवाजे तक आती है।</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3v18" />
+                <path d="M5 7h14" />
+                <path d="M3 13l2-6 2 6a2 2 0 0 1-4 0z" />
+                <path d="M17 13l2-6 2 6a2 2 0 0 1-4 0z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-title">सही डिजिटल तौल</h3>
+              <p class="feature-desc">इलेक्ट्रॉनिक डिजिटल कांटे से आपके सामने सटीक तौल। किसी भी तरह की हेराफेरी से पूरी तरह मुक्त सेवा।</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M9 9h6M9 12h6M11 9c1.5 0 2.5 1 2.5 2.2S12.5 13.5 11 13.5L14.5 17" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-title">उचित बाजार भाव</h3>
+              <p class="feature-desc">हर प्रकार के कबाड़ का स्थानीय बाजार के अनुसार सही और पारदर्शी दाम, जिसकी जानकारी आप पहले पूछ सकते हैं।</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="6" width="20" height="12" rx="2" />
+                <circle cx="12" cy="12" r="2.5" />
+                <path d="M6 12h.01M18 12h.01" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-title">तुरंत भुगतान</h3>
+              <p class="feature-desc">तौल पूरा होते ही मौके पर नकद (Cash) या UPI (PhonePe / GPay / Paytm) द्वारा तुरंत पूरा भुगतान।</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+                <path d="M9 16l2 2 4-4" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-title">आसान बुकिंग</h3>
+              <p class="feature-desc">वेबसाइट के फॉर्म, सीधे फोन कॉल या एक WhatsApp मैसेज के जरिए मिनटों में Pickup का समय तय करें।</p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-title">गांव और कस्बों में सेवा</h3>
+              <p class="feature-desc">केवल बड़े शहर नहीं, बल्कि स्थानीय गांवों, मोहल्लों, कस्बों और आसपास के ग्रामीण इलाकों में भी समान रूप से सेवा।</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. How It Works (5-Step Process)
+         ====================================================================== -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">सरल प्रक्रिया</span>
+          <h2 class="section-title">कबाड़ बेचने के 5 आसान चरण</h2>
+          <p class="section-subtitle">
+            बुकिंग से लेकर पैसे मिलने तक — पूरी प्रक्रिया आसान, तेज़ और पूरी तरह पारदर्शी है।
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-number" aria-hidden="true">1</div>
+            <p class="step-text">वेबसाइट या फोन से संपर्क करें।</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-number" aria-hidden="true">2</div>
+            <p class="step-text">कबाड़ की जानकारी दें।</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-number" aria-hidden="true">3</div>
+            <p class="step-text">Pickup बुक करें।</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-number" aria-hidden="true">4</div>
+            <p class="step-text">हमारे कर्मचारी आपके घर पहुंचेंगे।</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-number" aria-hidden="true">5</div>
+            <p class="step-text">तौल के बाद भुगतान प्राप्त करें।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. Pickup Booking Form (WhatsApp Integration)
+         ====================================================================== -->
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">ऑनलाइन बुकिंग</span>
+          <h2 class="section-title">घर से कबाड़ Pickup बुक करें</h2>
+          <p class="section-subtitle">
+            नीचे दी गई जानकारी भरें और "Pickup बुक करें" पर क्लिक करें — आपका पूरा विवरण सीधे हमारे WhatsApp पर खुल जाएगा।
+          </p>
+        </div>
+
+        <div class="booking-layout">
+          <div class="booking-info-panel">
+            <h3>Pickup बुक करने से पहले जानें</h3>
+            <ul class="booking-perks">
+              <li>
+                <span aria-hidden="true">✔</span>
+                <span>आप एक साथ कई प्रकार का कबाड़ (जैसे लोहा, अखबार, प्लास्टिक आदि) चुन सकते हैं।</span>
+              </li>
+              <li>
+                <span aria-hidden="true">✔</span>
+                <span>फॉर्म सबमिट करते ही पूरी जानकारी के साथ WhatsApp खुलता है ताकि बातचीत तुरंत शुरू हो सके।</span>
+              </li>
+              <li>
+                <span aria-hidden="true">✔</span>
+                <span>हमारे कर्मचारी डिजिटल तौल कांटा लेकर आपके बताए गए पते और तारीख पर पहुंचते हैं।</span>
+              </li>
+              <li>
+                <span aria-hidden="true">✔</span>
+                <span>यदि आप फोन पर बात करना चाहें तो नीचे दिए गए नंबर पर सीधे कॉल कर सकते हैं।</span>
+              </li>
+            </ul>
+            <a href="tel:+91XXXXXXXXXX" class="btn btn-yellow" data-bind-href="phoneHref">
+              सीधे कॉल पर बुक करें
+            </a>
+          </div>
+
+          <div class="booking-form-card">
+            <form id="pickup-booking-form" novalidate>
+              <div class="form-grid">
+                <div class="form-grid form-grid-2">
+                  <div class="form-group">
+                    <label for="customer-name" class="form-label">
+                      ग्राहक का नाम <span class="required-star">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="customer-name"
+                      name="customerName"
+                      class="form-control"
+                      placeholder="उदा. राजेश शर्मा"
+                      autocomplete="name"
+                      required
+                    />
+                    <span class="field-error" id="error-customer-name" role="alert"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="customer-mobile" class="form-label">
+                      मोबाइल नंबर <span class="required-star">*</span>
+                    </label>
+                    <input
+                      type="tel"
+                      id="customer-mobile"
+                      name="mobileNumber"
+                      class="form-control font-en"
+                      placeholder="10 अंकों का मोबाइल नंबर"
+                      inputmode="numeric"
+                      maxlength="13"
+                      autocomplete="tel"
+                      required
+                    />
+                    <span class="field-error" id="error-customer-mobile" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-grid form-grid-2">
+                  <div class="form-group">
+                    <label for="village-mohalla" class="form-label">
+                      गांव / मोहल्ला <span class="required-star">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="village-mohalla"
+                      name="villageMohalla"
+                      class="form-control"
+                      placeholder="अपने गांव या मोहल्ले का नाम लिखें"
+                      required
+                    />
+                    <span class="field-error" id="error-village-mohalla" role="alert"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="pickup-date" class="form-label">
+                      पसंदीदा Pickup तारीख <span class="required-star">*</span>
+                    </label>
+                    <input
+                      type="date"
+                      id="pickup-date"
+                      name="pickupDate"
+                      class="form-control font-en"
+                      required
+                    />
+                    <span class="field-error" id="error-pickup-date" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="full-address" class="form-label">
+                    पूरा पता (मकान नंबर, गली / लैंडमार्क) <span class="required-star">*</span>
+                  </label>
+                  <textarea
+                    id="full-address"
+                    name="fullAddress"
+                    class="form-control"
+                    rows="2"
+                    placeholder="मकान नंबर, नजदीकी मंदिर/स्कूल/चौराहा और कस्बे का नाम"
+                    required
+                  ></textarea>
+                  <span class="field-error" id="error-full-address" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <span class="form-label" id="scrap-categories-label">
+                    कबाड़ की श्रेणी चुनें (एक से अधिक चुन सकते हैं) <span class="required-star">*</span>
+                  </span>
+                  <div
+                    class="category-checkbox-grid"
+                    id="booking-categories-list"
+                    role="group"
+                    aria-labelledby="scrap-categories-label"
+                  >
+                    <!-- Populated dynamically from config.js -->
+                  </div>
+                  <span class="field-error" id="error-scrap-categories" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="approx-quantity" class="form-label">
+                    अनुमानित मात्रा <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="approx-quantity"
+                    name="approxQuantity"
+                    class="form-control"
+                    placeholder="उदा. लगभग 20-30 किलो / 2 बोरी / 1 खराब कूलर"
+                    required
+                  />
+                  <span class="field-error" id="error-approx-quantity" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="additional-message" class="form-label">
+                    अतिरिक्त संदेश (वैकल्पिक)
+                  </label>
+                  <textarea
+                    id="additional-message"
+                    name="additionalMessage"
+                    class="form-control"
+                    rows="2"
+                    placeholder="समय की सुविधा या कबाड़ से जुड़ी कोई खास जानकारी लिखें"
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-whatsapp" id="submit-booking-btn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.91-.12-.45-.14-1.02-.34-1.76-.66-3.09-1.34-5.11-4.46-5.26-4.67-.15-.21-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.55c.28-.31.62-.38.82-.38.21 0 .41 0 .59.01.19.01.44-.07.69.53.26.62.88 2.15.96 2.31.08.16.13.34.03.55-.1.21-.16.34-.31.52-.16.18-.33.4-.47.54-.16.16-.32.33-.14.65.18.31.82 1.35 1.76 2.19 1.21 1.08 2.23 1.42 2.55 1.58.31.16.49.13.68-.08.18-.21.79-.92 1-1.23.21-.31.42-.26.7-.16.29.1 1.82.86 2.13 1.01.31.16.52.23.59.36.08.13.08.75-.16 1.43z" />
+                  </svg>
+                  <span>WhatsApp पर Pickup बुक करें</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Transparent WhatsApp handoff link (NO fake confirmation message) -->
+            <div class="whatsapp-handoff-box" id="booking-whatsapp-handoff" role="status" aria-live="polite">
+              <p>
+                <strong>आपका बुकिंग विवरण WhatsApp संदेश के लिए तैयार है।</strong>
+                यदि WhatsApp नई विंडो में अपने आप न खुला हो, तो नीचे दिए गए बटन पर क्लिक करके संदेश भेजें:
+              </p>
+              <a
+                href="#"
+                id="booking-direct-wa-link"
+                class="btn btn-primary btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp में संदेश खोलें
+              </a>
+              <p class="whatsapp-preview-note" id="booking-placeholder-warning"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. Service Area & Google Maps Placeholder
+         ====================================================================== -->
+    <section class="section" id="service-area">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">सेवा क्षेत्र</span>
+          <h2 class="section-title">हम किन गांवों और कस्बों में सेवा देते हैं?</h2>
+          <p class="section-subtitle">
+            नीचे वे स्थान दिए गए हैं जहां हमारी Pickup टीम सेवा प्रदान करती है। (व्यापार मालिक इन्हें आसानी से <code class="font-en">config.js</code> में बदल सकते हैं।)
+          </p>
+        </div>
+
+        <div class="service-area-layout">
+          <div>
+            <div class="areas-grid" id="service-areas-grid">
+              <!-- Populated dynamically from config.js -->
+            </div>
+            <div class="placeholder-notice">
+              <strong>संपादन योग्य स्थान (Editable Placeholders):</strong> ऊपर दिए गए गांव/कस्बे केवल प्लेसहोल्डर हैं। अपनी वास्तविक सेवा वाली जगहें जोड़ने के लिए <code class="font-en">config.js</code> फ़ाइल में <code class="font-en">serviceAreas</code> सूची को अपडेट करें।
+            </div>
+          </div>
+
+          <div class="map-card" id="google-maps-container">
+            <!-- Populated dynamically: live Google Maps iframe if configured, otherwise clean placeholder -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         9. Customer Reviews (Editable Sample Placeholders)
+         ====================================================================== -->
+    <section class="section section-alt" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">ग्राहक अनुभव</span>
+          <h2 class="section-title">ग्राहकों की राय</h2>
+          <p class="section-subtitle">
+            नीचे संपादन योग्य उदाहरण समीक्षाएं (Sample Placeholders) दी गई हैं। वेबसाइट लाइव करते समय इन्हें अपने वास्तविक ग्राहकों की समीक्षाओं से बदलें।
+          </p>
+        </div>
+
+        <div class="reviews-grid" id="reviews-grid">
+          <!-- Populated dynamically from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         10. About Us (हमारे बारे में)
+         ====================================================================== -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-image-wrap reveal">
+          <img
+            id="about-img"
+            src="assets/images/about-kabadi-weighing.jpg"
+            alt="ग्राहक के घर के आंगन में डिजिटल कांटे से अखबार और गत्ते की पारदर्शी तौल"
+            width="600"
+            height="450"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="about-content">
+          <span class="section-badge">हमारे बारे में</span>
+          <h2 class="section-title">विश्वास, सही तौल और स्वच्छ रीसाइक्लिंग की स्थानीय पहल</h2>
+          <p>
+            <strong>अपना कबाड़ी वाला</strong> आपके अपने क्षेत्र के गांवों, मोहल्लों और कस्बों के लिए शुरू की गई एक भरोसेमंद स्थानीय कबाड़ Pickup सेवा है। हमारा उद्देश्य है कि घर, दुकान या खेत में पड़ा पुराना सामान बेचने के लिए आपको भारी बोझ उठाकर बाजार जाने या मोलभाव करने की परेशानी न उठानी पड़े।
+          </p>
+          <p>
+            हमारे प्रशिक्षित और विनम्र कर्मचारी सीधे आपके दरवाजे पर आते हैं, आपके सामने डिजिटल कांटे पर पारदर्शी तौल करते हैं, और तौल के तुरंत बाद नकद या UPI से भुगतान करते हैं। आपके द्वारा बेचा गया हर किलो लोहा, कागज, प्लास्टिक और इलेक्ट्रॉनिक कबाड़ सुरक्षित रीसाइक्लिंग के लिए भेजा जाता है — जिससे आपका घर भी साफ रहता है और पर्यावरण की भी रक्षा होती है।
+          </p>
+
+          <div class="about-pillars">
+            <div class="about-pillar">
+              <span aria-hidden="true">🤝</span>
+              <span>पूर्ण स्थानीय विश्वास</span>
+            </div>
+            <div class="about-pillar">
+              <span aria-hidden="true">⚖️</span>
+              <span>पारदर्शी डिजिटल तौल</span>
+            </div>
+            <div class="about-pillar">
+              <span aria-hidden="true">💰</span>
+              <span>उचित व स्पष्ट बाजार दाम</span>
+            </div>
+            <div class="about-pillar">
+              <span aria-hidden="true">♻️</span>
+              <span>पर्यावरण के अनुकूल रीसाइक्लिंग</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         11. Contact Section (संपर्क करें)
+         ====================================================================== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">संपर्क करें</span>
+          <h2 class="section-title">सीधे बात करें या संदेश भेजें</h2>
+          <p class="section-subtitle">
+            कबाड़ के ताज़ा भाव पूछने, बड़े लॉट का मूल्यांकन कराने या किसी भी जानकारी के लिए हमसे संपर्क करें।
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-label">फोन नंबर (Phone Number)</p>
+                <a href="tel:+91XXXXXXXXXX" class="contact-value font-en" data-bind="phoneDisplay" data-bind-href="phoneHref">
+                  +91 XXXXX XXXXX
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.91-.12-.45-.14-1.02-.34-1.76-.66-3.09-1.34-5.11-4.46-5.26-4.67-.15-.21-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.55c.28-.31.62-.38.82-.38.21 0 .41 0 .59.01.19.01.44-.07.69.53.26.62.88 2.15.96 2.31.08.16.13.34.03.55-.1.21-.16.34-.31.52-.16.18-.33.4-.47.54-.16.16-.32.33-.14.65.18.31.82 1.35 1.76 2.19 1.21 1.08 2.23 1.42 2.55 1.58.31.16.49.13.68-.08.18-.21.79-.92 1-1.23.21-.31.42-.26.7-.16.29.1 1.82.86 2.13 1.01.31.16.52.23.59.36.08.13.08.75-.16 1.43z" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-label">WhatsApp नंबर</p>
+                <a href="#contact" id="contact-wa-link" class="contact-value font-en" target="_blank" rel="noopener noreferrer" data-bind="whatsappDisplay">
+                  +91 XXXXX XXXXX
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-label">व्यापार का पता (Business Address)</p>
+                <p class="contact-value" data-bind="addressPlaceholder">
+                  [दुकान / गोदाम का पता यहाँ लिखें]
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-label">सेवा क्षेत्र व समय</p>
+                <p class="contact-value" data-bind="serviceRadiusPlaceholder">
+                  [आपके कस्बे और आसपास के गांव]
+                </p>
+                <p class="area-meta" data-bind="workingHours">सोमवार से रविवार: सुबह 8:00 बजे से शाम 7:00 बजे तक</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6" />
+                  <line x1="8" y1="2" x2="8" y2="18" />
+                  <line x1="16" y1="6" x2="16" y2="22" />
+                </svg>
+              </div>
+              <div>
+                <p class="contact-label">Google Maps लोकेशन</p>
+                <a href="#service-area" class="contact-value" id="contact-maps-link">
+                  सेवा क्षेत्र व मैप प्लेसहोल्डर देखें →
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h3 style="margin-top:0; color: var(--green-darker);">संपर्क फॉर्म (WhatsApp पर संदेश भेजें)</h3>
+            <p style="margin-top:0; color: var(--text-muted); font-size:0.94rem;">
+              अपना सवाल या संदेश लिखें — सबमिट करने पर यह सीधे WhatsApp चैट में खुलेगा।
+            </p>
+            <form id="contact-enquiry-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">
+                    आपका नाम <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="contactName"
+                    class="form-control"
+                    placeholder="अपना नाम लिखें"
+                    required
+                  />
+                  <span class="field-error" id="error-contact-name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-phone" class="form-label">
+                    मोबाइल नंबर <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="contact-phone"
+                    name="contactPhone"
+                    class="form-control font-en"
+                    placeholder="10 अंकों का मोबाइल नंबर"
+                    inputmode="numeric"
+                    maxlength="13"
+                    required
+                  />
+                  <span class="field-error" id="error-contact-phone" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message" class="form-label">
+                    आपका संदेश / पूछताछ <span class="required-star">*</span>
+                  </label>
+                  <textarea
+                    id="contact-message"
+                    name="contactMessage"
+                    class="form-control"
+                    rows="4"
+                    placeholder="उदा. मुझे लोहे और पुराने अखबार का भाव पूछना है / दुकान से गत्ता उठवाना है"
+                    required
+                  ></textarea>
+                  <span class="field-error" id="error-contact-message" role="alert"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                  WhatsApp पर संदेश भेजें
+                </button>
+              </div>
+            </form>
+
+            <div class="whatsapp-handoff-box" id="contact-whatsapp-handoff" role="status" aria-live="polite">
+              <p>
+                <strong>आपका संपर्क संदेश तैयार है।</strong> यदि WhatsApp अपने आप न खुला हो, तो नीचे क्लिक करें:
+              </p>
+              <a
+                href="#"
+                id="contact-direct-wa-link"
+                class="btn btn-whatsapp btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp में खोलें
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       12. Footer
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand-logo" aria-label="अपना कबाड़ी वाला">
+            <span class="brand-mark" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5" />
+                <path d="M11 19h8.2a1.8 1.8 0 0 0 1.55-.88 1.8 1.8 0 0 0 .01-1.78l-3.95-6.84" />
+                <path d="M9.5 5.5l1.53-2.65a1.8 1.8 0 0 1 3.12 0l3.05 5.29" />
+                <path d="M14 16l-3 3 3 3" />
+              </svg>
+            </span>
+            <span class="footer-brand-name" data-bind="businessName">अपना कबाड़ी वाला</span>
+          </a>
+          <p class="footer-desc" data-bind="description">
+            गांव, कस्बों और आसपास के क्षेत्रों में घर-घर जाकर सही तौल और उचित दाम पर पुराना कबाड़ खरीदने की विश्वसनीय स्थानीय सेवा।
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">त्वरित लिंक</h3>
+          <ul class="footer-links">
+            <li><a href="#home" class="font-en">Home</a></li>
+            <li><a href="#categories">हम क्या खरीदते हैं?</a></li>
+            <li><a href="#services">हमारी सेवाएं</a></li>
+            <li><a href="#booking">कबाड़ बेचें (Pickup बुक करें)</a></li>
+            <li><a href="#about">हमारे बारे में</a></li>
+            <li><a href="#contact">संपर्क करें</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">कबाड़ श्रेणियां</h3>
+          <ul class="footer-links" id="footer-categories-links">
+            <li><a href="#categories">लोहा और स्टील</a></li>
+            <li><a href="#categories">तांबा, पीतल व एल्युमिनियम</a></li>
+            <li><a href="#categories">अखबार, किताबें व गत्ता</a></li>
+            <li><a href="#categories">प्लास्टिक व पुरानी बैटरी</a></li>
+            <li><a href="#categories">पुराने इलेक्ट्रॉनिक सामान</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">संपर्क विवरण</h3>
+          <ul class="footer-links">
+            <li>
+              <strong>फ़ोन:</strong>
+              <a href="tel:+91XXXXXXXXXX" class="font-en" data-bind="phoneDisplay" data-bind-href="phoneHref">+91 XXXXX XXXXX</a>
+            </li>
+            <li>
+              <strong>WhatsApp:</strong>
+              <a href="#booking" id="footer-wa-link" class="font-en" target="_blank" rel="noopener noreferrer" data-bind="whatsappDisplay">+91 XXXXX XXXXX</a>
+            </li>
+            <li>
+              <strong>पता:</strong>
+              <span data-bind="addressPlaceholder">[दुकान / गोदाम का पता]</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin:0;">
+          © <span data-bind="copyrightYear">2026</span> <span data-bind="businessName">अपना कबाड़ी वाला</span>। सर्वाधिकार सुरक्षित।
+        </p>
+        <div class="footer-bottom-links">
+          <a href="privacy-policy.html">Privacy Policy (गोपनीयता नीति)</a>
+          <a href="#booking">Pickup बुक करें</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       13. Fixed Mobile Action Bar
+       ======================================================================== -->
+  <nav class="mobile-action-bar" aria-label="त्वरित मोबाइल कार्रवाई">
+    <a href="tel:+91XXXXXXXXXX" class="mobile-bar-btn mobile-bar-call" data-bind-href="phoneHref">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+      <span>Call Now</span>
+    </a>
+
+    <a
+      href="#booking"
+      id="mobile-bar-wa-btn"
+      class="mobile-bar-btn mobile-bar-wa"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.01c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.91-.12-.45-.14-1.02-.34-1.76-.66-3.09-1.34-5.11-4.46-5.26-4.67-.15-.21-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.55c.28-.31.62-.38.82-.38.21 0 .41 0 .59.01.19.01.44-.07.69.53.26.62.88 2.15.96 2.31.08.16.13.34.03.55-.1.21-.16.34-.31.52-.16.18-.33.4-.47.54-.16.16-.32.33-.14.65.18.31.82 1.35 1.76 2.19 1.21 1.08 2.23 1.42 2.55 1.58.31.16.49.13.68-.08.18-.21.79-.92 1-1.23.21-.31.42-.26.7-.16.29.1 1.82.86 2.13 1.01.31.16.52.23.59.36.08.13.08.75-.16 1.43z" />
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+
+    <a href="#booking" class="mobile-bar-btn mobile-bar-book">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="18" rx="2" />
+        <line x1="16" y1="2" x2="16" y2="6" />
+        <line x1="8" y1="2" x2="8" y2="6" />
+        <line x1="3" y1="10" x2="21" y2="10" />
+      </svg>
+      <span>Book Pickup</span>
+    </a>
+  </nav>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
